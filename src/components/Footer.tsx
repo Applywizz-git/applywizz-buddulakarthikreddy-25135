@@ -53,12 +53,12 @@ const Footer: React.FC = () => {
             <div className="flex items-center space-x-2 mb-4">
               <Brain className="h-8 w-8 text-cyber-teal" />
               <span className="text-2xl font-bold text-gradient">
-                TEJO MAHESH AAREPALLI
+                KARTHIK REDDY
               </span>
             </div>
             <p className="text-muted-foreground mb-4 leading-relaxed">
-              AI / Machine Learning Engineer dedicated to building intelligent solutions 
-              across healthcare and financial domains.
+              Data Scientist with 2+ years of experience in healthcare and banking, 
+              delivering measurable impact through intelligent AI solutions.
             </p>
             <div className="flex items-center text-sm text-muted-foreground">
               <Brain className="w-4 h-4 mr-2 text-cyber-teal" />
@@ -123,13 +123,13 @@ const Footer: React.FC = () => {
                 {portfolioData.contact.location}
               </motion.p>
               <motion.a
-                href={portfolioData.contact.github}
+                href={portfolioData.contact.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block text-muted-foreground hover:text-cyber-teal transition-colors"
                 whileHover={{ x: 5 }}
               >
-                GitHub Profile →
+                LinkedIn Profile →
               </motion.a>
             </div>
           </motion.div>
@@ -150,7 +150,7 @@ const Footer: React.FC = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.7 }}
             >
-              © {currentYear} Tejo Mahesh Aarepalli. All rights reserved.
+              © {currentYear} Karthik Reddy. All rights reserved.
             </motion.p>
 
             {/* Made with Love */}

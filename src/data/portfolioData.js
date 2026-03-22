@@ -1,229 +1,189 @@
-// AI / Machine Learning Portfolio Data
-// All content for Tejo Mahesh Aarepalli's portfolio website
+// AI / Data Science Portfolio Data
+// All content for Karthik Reddy's portfolio website
 
 const portfolioData = {
   personalInfo: {
-    name: "TEJO MAHESH AAREPALLI",
-    title: "AI / Machine Learning Engineer",
-    location: "Des Plaines, IL",
-    phone: "+1 (224) 486-9160",
-    email: "maheshaarepalli11@gmail.com",
-    github: "https://github.com/tejoaarepalli",
+    name: "KARTHIK REDDY",
+    title: "Data Scientist",
+    location: "Jersey City, NJ",
+    phone: "+1 (201) 589-7324",
+    email: "karthikreddy171311@gmail.com",
+    linkedin: "https://www.linkedin.com/in/karthik-reddy-68981ab0/",
     profileImage: "/image.png",
-    resume: "/AWL-4686-12032026-0325-resume_tejo-mahesh-aarepalli_aiml.pdf"
+    resume: "#"
   },
 
-  summary: "AI / Machine Learning Engineer with 2+ years of experience building machine learning, deep learning, and Generative AI solutions across healthcare and financial domains. Experienced in developing end-to-end ML pipelines, LLM applications, and NLP systems using Python, PyTorch, TensorFlow, Scikit-learn, and Apache Spark. Hands-on experience implementing Retrieval-Augmented Generation (RAG), prompt engineering, and LLM fine-tuning with Hugging Face and LoRA, along with deploying scalable ML services using MLflow, Docker, FastAPI, Kafka, and Airflow for enterprise analytics and AI applications.",
+  summary: "Data Scientist with 2+ years of experience applying Machine Learning and AI in healthcare and banking, delivering measurable impact including 18% improvement in risk prediction accuracy and 15% increase in campaign ROI. Skilled in end-to-end Data Science workflows, from data preprocessing and feature engineering to model development and deployment using Python, SQL, Scikit-learn, and AWS SageMaker. Experienced in building scalable data pipelines, real-time inference systems with FastAPI, and model monitoring using MLflow, with working exposure to NLP and Generative AI applications.",
 
   skills: {
     programmingDataProcessing: [
       "Python",
       "SQL",
-      "PySpark",
       "Pandas",
       "NumPy"
     ],
-    machineLearningDeepLearning: [
-      "Supervised Learning",
-      "Unsupervised Learning",
-      "Deep Learning",
-      "Feature Engineering",
-      "Model Training",
-      "Model Evaluation",
-      "Hyperparameter Optimization",
-      "Ensemble Learning",
-      "Time Series Forecasting",
-      "Classification",
-      "Regression",
-      "Clustering"
-    ],
-    mlFrameworks: [
-      "Scikit-learn",
-      "PyTorch",
-      "TensorFlow",
+    machineLearningAI: [
+      "Machine Learning (ML)",
+      "Supervised & Unsupervised Learning",
       "XGBoost",
-      "LightGBM"
+      "Random Forest",
+      "Scikit-learn",
+      "Natural Language Processing (NLP)",
+      "Deep Learning (PyTorch, TensorFlow)",
+      "Time Series Forecasting"
     ],
-    generativeAiLlms: [
-      "Large Language Models (LLMs)",
+    generativeAiModernSystems: [
       "Generative AI",
-      "Prompt Engineering",
-      "LLM Fine-Tuning (LoRA, PEFT)",
+      "Transformer Models (BERT, GPT-2)",
       "Retrieval-Augmented Generation (RAG)",
-      "LangChain",
-      "Hugging Face Transformers",
-      "Embeddings",
-      "Vector Search"
-    ],
-    naturalLanguageProcessing: [
-      "Text Classification",
-      "Named Entity Recognition (NER)",
-      "Semantic Search",
-      "Information Extraction"
+      "Agentic AI (Basic Understanding)",
+      "Prompt Engineering",
+      "LangChain (Basic)"
     ],
     mlOpsDeployment: [
       "MLflow",
-      "Experiment Tracking",
-      "Model Deployment",
-      "Model Monitoring",
-      "Docker"
-    ],
-    dataEngineeringBigData: [
-      "ETL/ELT Pipelines",
-      "Apache Spark",
-      "Apache Kafka",
-      "Apache Airflow",
-      "Databricks",
-      "Batch & Streaming Data Processing"
-    ],
-    cloudAiPlatforms: [
-      "AWS (S3, EC2, SageMaker)",
-      "Azure Machine Learning",
-      "Google Vertex AI"
-    ],
-    aiApisBackend: [
+      "Model Monitoring & Drift Detection",
+      "CI/CD for ML",
+      "Docker",
       "FastAPI",
-      "Flask",
-      "REST APIs"
+      "REST APIs",
+      "AWS SageMaker",
+      "AWS S3",
+      "EC2"
     ],
-    databasesWarehousing: [
-      "Snowflake",
+    dataEngineeringPipelines: [
+      "ETL/ELT Pipelines",
+      "Apache Airflow",
+      "Data Pipelines",
+      "Feature Engineering",
+      "Data Preprocessing"
+    ],
+    visualizationAnalytics: [
+      "Tableau",
+      "Power BI",
+      "Seaborn"
+    ],
+    statisticalAnalyticalMethods: [
+      "Hypothesis Testing",
+      "A/B Testing",
+      "Time Series Analysis",
+      "Regression Analysis",
+      "Dimensionality Reduction (PCA)",
+      "Cross-Validation"
+    ],
+    toolsPlatforms: [
+      "Git",
+      "Jira",
       "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "BigQuery"
+      "MySQL"
     ]
   },
 
   experience: [
     {
-      company: "Broadridge Financial Solutions",
-      role: "AI / ML Engineer",
-      location: "Nov 2025 - Present",
-      duration: "Present",
-      achievements: [
-        "Constructed a Retrieval-Augmented Generation (RAG) system using Python, LangChain, Hugging Face Transformers, and vector embeddings that indexed financial research and regulatory filings, enabling semantic search across 3M+ documents and cutting analyst research time by 40%.",
-        "Structured NLP pipelines with PyTorch and Hugging Face models to extract financial entities and compliance references from unstructured filings, increasing automated document intelligence accuracy to 92%.",
-        "Designed streaming data pipelines with Apache Spark, Kafka, and Airflow to process market feeds and transaction datasets in near real time, supporting ML feature pipelines handling 250K+ records per minute.",
-        "Developed deep learning time-series forecasting models using TensorFlow and PyTorch trained on trading indicators and market signals, improving short-term price prediction accuracy by 18% for portfolio analytics.",
-        "Optimized LLM responses through prompt engineering and prompt optimization using LangChain and embedding models, improving contextual answer relevance and reducing hallucination rates by 30% in the internal research assistant.",
-        "Built automated machine learning training pipelines with Python, Scikit-learn, XGBoost, and MLflow to manage experiment tracking, model evaluation, and versioning for financial anomaly detection models.",
-        "Deployed containerized model inference services using Docker, FastAPI, and REST APIs that integrated AI models into Broadridge research platforms, enabling secure scalable access for 200+ analysts.",
-        "Implemented model monitoring and explainability workflows with MLflow and feature importance analysis, enabling transparent predictions and supporting regulatory compliance for AI-driven financial analytics systems."
-      ]
-    },
-    {
-      company: "Cloudadorn Technology Solutions",
-      role: "Machine Learning Engineer",
-      location: "Dec 2024 - Nov 2025",
-      duration: "2024 - 2025",
-      achievements: [
-        "Created fraud detection and credit risk models using Python, Scikit-learn, and XGBoost on enterprise transaction datasets, improving fraud classification precision by 21% across payment monitoring systems.",
-        "Engineered distributed feature engineering pipelines with PySpark and Apache Spark to transform behavioral and transactional attributes from 50M+ financial records, enabling scalable model training for fraud analytics.",
-        "Implemented automated machine learning experimentation workflows using Python, Scikit-learn, and MLflow that tracked model performance and training iterations, reducing model development cycles by 35%.",
-        "Built deep learning anomaly detection models using PyTorch on sequential transaction patterns, increasing suspicious activity detection recall by 17% for AML monitoring systems.",
-        "Constructed Retrieval-Augmented Generation pipelines using LangChain, Hugging Face Transformers, embeddings, and vector search to analyze regulatory reports and financial documents, enabling faster compliance insight retrieval.",
-        "Fine-tuned transformer-based NLP models using Hugging Face and LoRA techniques on financial text corpora, improving entity extraction accuracy from compliance documentation to 90%.",
-        "Designed real-time data ingestion pipelines using Apache Kafka and Apache Airflow to integrate payment streams and customer data feeds, enabling fraud risk scoring for 200K+ transactions per hour.",
-        "Deployed containerized ML inference services using Docker, FastAPI, and REST APIs to operationalize fraud prediction models within enterprise analytics platforms used by risk investigation teams."
-      ]
-    },
-    {
-      company: "Sahrudaya Healthcare",
+      company: "Centene Corporation",
       role: "Data Scientist",
-      location: "Apr 2022 - Jan 2023",
-      duration: "2022 - 2023",
+      location: "Saint Louis, MO",
+      duration: "Oct 2024 - Present",
       achievements: [
-        "Developed patient readmission risk prediction models using Python, Scikit-learn, and XGBoost trained on EHR datasets and ICD coded records, improving early identification of high risk patients by 19% for clinical care teams.",
-        "Engineered feature engineering workflows with Python, Pandas, and PySpark to transform structured EHR attributes and patient history data into model ready datasets, enabling scalable training across 1M+ patient records.",
-        "Built NLP pipelines using PyTorch and Hugging Face Transformers to extract medical entities from physician notes and discharge summaries, increasing automated clinical information extraction accuracy to 91%.",
-        "Optimized model performance using hyperparameter tuning and experiment tracking with MLflow which improved predictive accuracy of healthcare risk models and reduced experimentation time by 30%.",
-        "Created disease progression and patient risk stratification models with Scikit-learn and XGBoost that analyzed demographics and treatment patterns, enabling clinicians to prioritize preventive care for high risk populations.",
-        "Designed distributed healthcare data pipelines using Apache Spark and PySpark that integrated claims data, EHR records, and clinical datasets to generate reliable features for predictive modeling workflows.",
-        "Integrated machine learning inference services through FastAPI and REST APIs which allowed clinical dashboards to retrieve real time patient risk predictions during treatment planning.",
-        "Established model evaluation and monitoring pipelines using MLflow that tracked prediction performance across healthcare datasets and ensured stable deployment of patient outcome prediction models."
+        "Developed Machine Learning models using XGBoost and Scikit-learn to identify high-risk patients, improving readmission prediction accuracy by 18% and enabling earlier clinical interventions.",
+        "Built scalable data pipelines using Python, SQL, and AWS SageMaker to process clinical datasets, reducing model training time by 30% and improving pipeline reliability.",
+        "Integrated real-time inference into backend systems using FastAPI and REST APIs, enabling sub-second patient risk scoring across clinical workflows.",
+        "Improved model performance through hyperparameter tuning and cross-validation, increasing precision-recall balance and reducing false positives in care recommendations.",
+        "Established model monitoring workflows using MLflow to track performance and detect drift, ensuring stability and compliance with healthcare standards.",
+        "Applied SHAP-based explainability techniques to interpret model outputs, improving transparency and trust among clinical stakeholders effectively.",
+        "Worked closely with clinicians, product managers, and engineering teams to translate requirements into deployable machine learning solutions used in care management systems.",
+        "Deployed end-to-end machine learning pipelines on AWS SageMaker with CI/CD integration, enabling automated retraining and reducing manual operational effort."
+      ]
+    },
+    {
+      company: "PNB",
+      role: "Junior Data Scientist",
+      location: "India",
+      duration: "Aug 2022 - Sep 2023",
+      achievements: [
+        "Built customer segmentation models using clustering techniques in Scikit-learn, improving campaign targeting and increasing marketing ROI by 15%.",
+        "Designed and automated ETL pipelines using Python, SQL, and Apache Airflow to process over 5M+ records, reducing manual data processing time by 40%.",
+        "Developed time series forecasting models using Prophet to predict customer behavior trends and support retention strategy planning effectively.",
+        "Performed data preprocessing and feature engineering on financial datasets, improving input quality and consistency for downstream machine learning models.",
+        "Created interactive Tableau dashboards to visualize customer insights, enabling faster and more informed business decisions across teams effectively.",
+        "Implemented model evaluation workflows using cross-validation and performance metrics, ensuring robustness and generalization of predictive models.",
+        "Collaborated with business and marketing teams to convert analytical findings into actionable strategies for customer retention and targeting.",
+        "Analyzed large-scale datasets using Python and SQL to identify behavioral patterns and support decision-making across business units effectively."
       ]
     }
   ],
 
   projects: [
     {
-      title: "Enterprise Generative AI Knowledge Assistant",
-      description: "Built document ingestion and preprocessing pipelines using Python, PySpark, Apache Spark, and Databricks on AWS to process large volumes of enterprise documents and research reports, enabling scalable data preparation for LLM based knowledge retrieval.",
-      technologies: ["Python", "PySpark", "LangChain", "Hugging Face", "Azure ML", "Docker", "FastAPI"],
+      title: "Transformer-Based NLP System for Abstractive Text Summarization",
+      description: "Fine-tuned transformer-based models (BERT, GPT-2) using PyTorch on the CNN/DailyMail dataset to generate abstractive summaries in a Generative AI context, improving ROUGE scores over baseline methods.",
+      technologies: ["Python", "NLP", "PyTorch", "BERT", "GPT-2", "CNN/DailyMail"],
       liveUrl: "#",
-      repoUrl: "https://github.com/tejoaarepalli",
       image: "/enterprise_ai.png"
     },
     {
-      title: "Fraud Detection Machine Learning Platform",
-      description: "Engineered data ingestion and feature processing pipelines using PySpark, Apache Spark, Apache Kafka, and Databricks to transform high volume transaction streams into model ready datasets for fraud analytics.",
-      technologies: ["Python", "Scikit-learn", "XGBoost", "Apache Kafka", "MLflow", "Azure ML", "FastAPI"],
+      title: "Machine Learning Ranking Model Evaluation and Validation Framework",
+      description: "Developed ranking validation pipelines using Python and Scikit-learn to evaluate model outputs with ranking-based metrics, enabling accurate comparison of multiple prediction models.",
+      technologies: ["Python", "Scikit-learn", "Ranking Metrics", "Statistical Methods"],
       liveUrl: "#",
-      repoUrl: "https://github.com/tejoaarepalli",
       image: "/fraud_detection.png"
     }
   ],
 
   education: [
     {
-      degree: "Master of Science in Computer Science",
-      institution: "Campbellsville University",
-      location: "Kentucky, USA",
-      duration: "Graduate"
+      degree: "Masters in Data Science",
+      institution: "New Jersey Institute of Technology",
+      location: "New Jersey, USA",
+      duration: "Sep 2023 - Aug 2025"
     },
     {
-      degree: "Bachelor of Technology in Computer Science",
-      institution: "Jawaharlal Nehru Technological University Kakinada",
+      degree: "Bachelor of Technology in Electronics and communication Engineering",
+      institution: "KL University",
       location: "Andhra Pradesh, India",
-      duration: "Graduate"
+      duration: "Jun 2019 - Aug 2023"
     }
   ],
 
   certifications: [
     {
-      name: "AWS Certified Machine Learning Engineer",
-      provider: "Amazon Web Services",
-      year: "2024",
-      credentialUrl: "#"
-    },
-    {
-      name: "Google Cloud Certified - Generative AI Studio",
-      provider: "Google Cloud",
-      year: "2024",
-      credentialUrl: "#"
+      name: "IBM Data Science Professional Certificate",
+      provider: "Coursera",
+      year: ""
     },
     {
       name: "Machine Learning Specialization",
       provider: "Coursera",
-      year: "2023",
-      credentialUrl: "#"
+      year: ""
     },
     {
       name: "Deep Learning Specialization",
       provider: "Coursera",
-      year: "2023",
-      credentialUrl: "#"
+      year: ""
     },
     {
-      name: "Machine Learning Engineering for Production (MLOps)",
+      name: "Applied Data Science with Python Specialization",
       provider: "Coursera",
-      year: "2023",
-      credentialUrl: "#"
+      year: ""
     },
     {
-      name: "Generative AI for Developers",
-      provider: "LinkedIn Learning",
-      year: "2024",
-      credentialUrl: "#"
+      name: "Natural Language Processing Specialization",
+      provider: "Coursera",
+      year: ""
+    },
+    {
+      name: "Generative AI with Large Language Models",
+      provider: "Coursera",
+      year: ""
     }
   ],
 
   contact: {
-    email: "maheshaarepalli11@gmail.com",
-    phone: "+1 (224) 486-9160",
-    github: "https://github.com/tejoaarepalli",
-    location: "Des Plaines, IL"
+    email: "karthikreddy171311@gmail.com",
+    phone: "+1 (201) 589-7324",
+    linkedin: "https://www.linkedin.com/in/karthik-reddy-68981ab0/",
+    location: "Jersey City, NJ"
   }
 };
 

@@ -19,14 +19,14 @@ const Skills: React.FC = () => {
 
   const skillCategories = [
     {
-      title: 'Generative AI & LLMs',
-      skills: portfolioData.skills.generativeAiLlms,
+      title: 'Generative AI & Modern Systems',
+      skills: portfolioData.skills.generativeAiModernSystems,
       color: 'cyber-teal',
       bgColor: 'bg-cyber-teal/10'
     },
     {
-      title: 'Machine Learning & Deep Learning',
-      skills: portfolioData.skills.machineLearningDeepLearning,
+      title: 'Machine Learning & AI',
+      skills: portfolioData.skills.machineLearningAI,
       color: 'cyber-green',
       bgColor: 'bg-cyber-green/10'
     },
@@ -37,20 +37,20 @@ const Skills: React.FC = () => {
       bgColor: 'bg-cyber-amber/10'
     },
     {
-      title: 'Natural Language Processing',
-      skills: portfolioData.skills.naturalLanguageProcessing,
+      title: 'Data Engineering & Pipelines',
+      skills: portfolioData.skills.dataEngineeringPipelines,
       color: 'cyber-teal',
       bgColor: 'bg-cyber-teal/10'
     },
     {
-      title: 'Data Engineering & Big Data',
-      skills: portfolioData.skills.dataEngineeringBigData,
+      title: 'Statistical & Analytical Methods',
+      skills: portfolioData.skills.statisticalAnalyticalMethods,
       color: 'cyber-green',
       bgColor: 'bg-cyber-green/10'
     },
     {
-      title: 'Cloud & AI Platforms',
-      skills: portfolioData.skills.cloudAiPlatforms,
+      title: 'Visualization & Tools',
+      skills: [...portfolioData.skills.visualizationAnalytics, ...portfolioData.skills.toolsPlatforms],
       color: 'cyber-amber',
       bgColor: 'bg-cyber-amber/10'
     }

@@ -186,7 +186,7 @@ const Hero: React.FC = () => {
             >
               Crafting state-of-the-art Generative AI, RAG systems, and end-to-end Machine Learning pipelines. 
               Specializing in transforming complex datasets into actionable intelligence with 2+ years 
-              of expertise in Healthcare and Finance.
+              of expertise in Healthcare and Banking.
             </motion.p>
 
             {/* CTA Buttons */}

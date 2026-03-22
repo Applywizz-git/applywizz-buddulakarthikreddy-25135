@@ -24,16 +24,16 @@ const About: React.FC = () => {
       description: 'Global Rankings'
     },
     {
-      icon: Database,
-      value: '3M+',
-      label: 'Docs Processed',
-      description: 'Semantic Indexing'
+      icon: TrendingUp,
+      value: '18%',
+      label: 'Prediction Gain',
+      description: 'Higher Accuracy'
     },
     {
-      icon: TrendingUp,
-      value: '92%',
-      label: 'Model Accuracy',
-      description: 'Higher Precision'
+      icon: Database,
+      value: '15%',
+      label: 'ROI Increase',
+      description: 'Campaign Results'
     }
   ];
 
@@ -89,9 +89,9 @@ const About: React.FC = () => {
                   {portfolioData.summary}
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  My expertise spans across Generative AI, Retrieval-Augmented Generation (RAG), 
+                  My expertise spans across Machine Learning, Generative AI (RAG), 
                   Time-Series Forecasting, and NLP. I'm passionate about building intelligent, 
-                  scalable systems that solve complex problems in healthcare and finance.
+                  scalable systems that solve complex problems in healthcare and banking.
                 </p>
               </div>
             </motion.div>
@@ -141,9 +141,9 @@ const About: React.FC = () => {
                 <div className="w-16 h-16 bg-cyber-teal/20 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Brain className="w-8 h-8 text-cyber-teal" />
                 </div>
-                <h4 className="font-semibold mb-2">Generative AI & LLMs</h4>
+                <h4 className="font-semibold mb-2">Machine Learning & AI</h4>
                 <p className="text-sm text-muted-foreground">
-                  RAG systems, fine-tuning with LoRA/PEFT, and advanced prompt engineering
+                  Supervised/Unsupervised learning, XGBoost, and ranking model evaluation
                 </p>
               </div>
               <div className="card-glow p-6 text-center">
@@ -152,7 +152,7 @@ const About: React.FC = () => {
                 </div>
                 <h4 className="font-semibold mb-2">Deep Learning & NLP</h4>
                 <p className="text-sm text-muted-foreground">
-                  Entity extraction, semantic search, and time-series forecasting with PyTorch
+                  Text summarization with BERT/GPT-2 and advanced language modeling
                 </p>
               </div>
               <div className="card-glow p-6 text-center">

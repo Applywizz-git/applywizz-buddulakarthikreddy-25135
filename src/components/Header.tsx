@@ -267,7 +267,7 @@ const Header: React.FC = () => {
               aria-label="Go to Home"
             >
               <Brain className="h-8 w-8 text-cyber-teal" />
-              <span className="text-xl font-bold text-gradient">TEJO MAHESH</span>
+              <span className="text-xl font-bold text-gradient">KARTHIK REDDY</span>
             </motion.button>
 
             {/* Desktop Navigation */}

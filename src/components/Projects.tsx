@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { ExternalLink, Github, ArrowRight } from 'lucide-react';
+import { ExternalLink, ArrowRight } from 'lucide-react';
 import { Button } from './ui/button';
 import portfolioData from '../data/portfolioData';
 
@@ -92,15 +92,6 @@ const Projects: React.FC = () => {
                           <ExternalLink className="w-4 h-4 mr-2" />
                           Live Demo
                         </Button>
-                        <Button
-                          size="sm"
-                          variant="outline"
-                          className="btn-secondary"
-                          onClick={() => window.open(project.repoUrl, '_blank')}
-                        >
-                          <Github className="w-4 h-4 mr-2" />
-                          Code
-                        </Button>
                       </div>
                     </div> */}
                   </div>
@@ -134,7 +125,7 @@ const Projects: React.FC = () => {
                     </div>
 
                     {/* Project Links */}
-                    {/* <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between">
                       <div className="flex space-x-3">
                         <motion.button
                           onClick={() => window.open(project.liveUrl, '_blank')}
@@ -145,15 +136,7 @@ const Projects: React.FC = () => {
                           <ArrowRight className="w-4 h-4" />
                         </motion.button>
                       </div>
-                      
-                      <motion.button
-                        onClick={() => window.open(project.repoUrl, '_blank')}
-                        className="text-muted-foreground hover:text-foreground transition-colors"
-                        whileHover={{ scale: 1.1, rotate: 15 }}
-                      >
-                        <Github className="w-5 h-5" />
-                      </motion.button>
-                    </div> */}
+                    </div>
                   </div>
                 </motion.div>
               </motion.div>

@@ -112,11 +112,11 @@ const Contact: React.FC = () => {
       href: '#'
     },
     {
-      icon: Github,
-      label: 'GitHub',
-      value: 'Check my repositories',
-      action: () => window.open(portfolioData.contact.github, '_blank'),
-      href: portfolioData.contact.github
+      icon: CheckCircle,
+      label: 'LinkedIn',
+      value: 'Let\'s connect on LinkedIn',
+      action: () => window.open(portfolioData.contact.linkedin, '_blank'),
+      href: portfolioData.contact.linkedin
     }
   ];
 
@@ -214,10 +214,9 @@ const Contact: React.FC = () => {
                   <Button
                     variant="outline"
                     className="btn-secondary"
-                    onClick={() => window.open(portfolioData.contact.github, '_blank')}
+                    onClick={() => window.open(portfolioData.contact.linkedin, '_blank')}
                   >
-                    <Github className="w-4 h-4 mr-2" />
-                    GitHub
+                    LinkedIn
                   </Button>
                 </div>
               </motion.div>
